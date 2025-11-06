@@ -1,0 +1,78 @@
+@media (min-width: 300px) and (max-width: 480px) {
+  /* body{
+    background-color: red;
+    } */
+}
+
+@media (min-width: 481px) and (max-width: 768px) {
+  /* body{
+    background-color: green
+    } */
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+  /* body{
+    background-color: skyblue;
+    } */
+}
+
+@media (min-width: 1025px) and (max-width: 1200px) {
+   /* body{
+    background-color: blue;
+    } */
+}
+
+@media (min-width: 1201px) and (max-width: 1500px) {
+    /* body{
+    background-color: purple;
+    } */
+}
+
+body{
+    background-color: aquamarine;
+    font-size: 20px;
+    text-align: justify;
+}
+
+.box{
+    text-align: center;
+    border: 2px solid blue;
+    border-radius: 5px 5px;
+    width: 55%;
+    margin-left: 260px;
+    padding-top: 40px;
+    height: 40%;
+}
+h1{
+    text-align: center;
+    font-size: 50px;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+input{
+      font-size: 20px;
+      font-weight: bold;
+      width: 40%;
+      outline: none;  
+      border: 2px solid gray;
+      border-radius: 5px 5px;
+}
+
+button{
+    height: 28px;
+    width: 150px;
+    font-size: 20px;
+    font-weight: bold;
+    border: 2px solid gray;
+    color: white;
+    background-color: black;
+    border-radius: 5px 5px;
+    margin-left: 30px;
+    margin-bottom: 20px;
+}
+
+button:active{
+    height: 26px;
+    width: 148px;
+}
